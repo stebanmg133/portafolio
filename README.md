@@ -1,4 +1,4 @@
-# de: Steban Muñoz Gallego
+# De: Steban Muñoz Gallego
 
 # Portafolio personal
 
