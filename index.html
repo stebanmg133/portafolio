@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esteban — Desarrollador Web &amp; Robótica</title>
+  <meta name="description" content="Portafolio personal: proyectos de desarrollo web, robótica y automatización.">
+  <meta name="theme-color" content="#08090b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Esteban — Desarrollador Web & Robótica">
+  <meta property="og:description" content="Portafolio personal: proyectos de desarrollo web, robótica y automatización.">
+  <meta property="og:image" content="assets/img/perfil.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23c9f75a'/%3E%3Ctext x='50' y='68' font-family='Arial,sans-serif' font-size='52' font-weight='700' text-anchor='middle' fill='%230b0d07'%3EE%3C/text%3E%3C/svg%3E">
+
+  <script>
+    (function () {
+      try {
+        var guardado = localStorage.getItem('tema');
+        var preferido = window.matchMedia('(prefers-color-scheme: light)').matches ? 'claro' : 'oscuro';
+        document.documentElement.dataset.tema = guardado || preferido;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===================== NAVEGACIÓN ===================== -->
+  <header class="nav" id="nav">
+    <div class="contenedor nav__interior">
+      <a class="nav__marca" href="#inicio" aria-label="Ir al inicio">
+        <span class="nav__monograma" id="nav-monograma">E</span>
+        <span class="nav__nombre" id="nav-nombre">Esteban</span>
+      </a>
+
+      <nav class="nav__menu" id="nav-menu" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#formacion">Formación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav__acciones">
+        <button class="icono-boton" id="boton-tema" type="button" aria-label="Cambiar tema">
+          <svg class="ico ico--sol" aria-hidden="true"><use href="#i-sol"></use></svg>
+          <svg class="ico ico--luna" aria-hidden="true"><use href="#i-luna"></use></svg>
+        </button>
+        <a class="boton boton--primario nav__cta" href="#contacto">Hablemos</a>
+        <button class="icono-boton nav__hamburguesa" id="boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+          <svg class="ico ico--abrir" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="ico ico--cerrar" aria-hidden="true"><use href="#i-cerrar"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="contenedor hero__grid">
+        <div class="hero__texto">
+          <p class="disponible reveal" id="hero-disponibilidad">
+            <span class="punto" aria-hidden="true"></span>
+            <span>Disponible para nuevos proyectos</span>
+          </p>
+
+          <h1 class="hero__nombre reveal" id="hero-nombre">Esteban</h1>
+          <p class="hero__rol reveal" id="hero-rol">Desarrollador Web &amp; Robótica</p>
+          <p class="hero__frase reveal" id="hero-frase"></p>
+
+          <div class="hero__acciones reveal">
+            <a class="boton boton--primario" href="#contacto">
+              Hablemos
+              <svg class="ico" aria-hidden="true"><use href="#i-flecha-arriba-derecha"></use></svg>
+            </a>
+            <a class="boton boton--fantasma" id="hero-cv" href="#" download hidden>
+              Descargar CV
+              <svg class="ico" aria-hidden="true"><use href="#i-descargar"></use></svg>
+            </a>
+          </div>
+
+          <div class="hero__redes reveal" id="hero-redes"></div>
+
+          <dl class="hero__stats reveal" id="hero-stats"></dl>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="retrato">
+            <img id="hero-foto" src="assets/img/perfil.jpg" alt="Retrato" width="960" height="1200">
+            <span class="retrato__degradado" aria-hidden="true"></span>
+          </div>
+
+          <div class="flotante flotante--estado">
+            <span class="punto" aria-hidden="true"></span>
+            <span id="hero-estado-flotante">Abierto a oportunidades</span>
+          </div>
+
+          <div class="flotante flotante--ubicacion">
+            <svg class="ico" aria-hidden="true"><use href="#i-ubicacion"></use></svg>
+            <span id="hero-ubicacion">Santiago, Chile</span>
+          </div>
+
+          <span class="hero__aro" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#sobre-mi" aria-label="Bajar a la sección Sobre mí">
+        <span>Scroll</span>
+        <svg class="ico" aria-hidden="true"><use href="#i-flecha-abajo"></use></svg>
+      </a>
+    </section>
+
+    <!-- ===================== MARQUESINA ===================== -->
+    <div class="marquesina" aria-hidden="true">
+      <div class="marquesina__pista" id="marquesina"></div>
+    </div>
+
+    <!-- ===================== SOBRE MÍ ===================== -->
+    <section class="seccion" id="sobre-mi">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <p class="etiqueta reveal">01 — Sobre mí</p>
+          <h2 class="seccion__titulo reveal">Curiosidad por cómo funcionan las cosas.</h2>
+        </div>
+
+        <div class="sobre__grid">
+          <div class="sobre__texto" id="sobre-texto"></div>
+          <dl class="sobre__datos reveal" id="sobre-datos"></dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICIOS ===================== -->
+    <section class="seccion seccion--alterna" id="servicios">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <p class="etiqueta reveal">02 — Servicios</p>
+          <h2 class="seccion__titulo reveal">En qué te puedo ayudar.</h2>
+          <p class="seccion__intro reveal">Del primer boceto al despliegue: interfaces, APIs y sistemas que funcionan en el mundo real.</p>
+        </div>
+        <div class="servicios" id="servicios-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PROYECTOS ===================== -->
+    <section class="seccion" id="proyectos">
+      <div class="contenedor">
+        <div class="seccion__cabecera seccion__cabecera--fila">
+          <div>
+            <p class="etiqueta reveal">03 — Proyectos</p>
+            <h2 class="seccion__titulo reveal">Trabajo reciente.</h2>
+          </div>
+          <p class="seccion__intro reveal">Una selección de cosas que he diseñado, programado y puesto a prueba.</p>
+        </div>
+        <div class="proyectos" id="proyectos-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCIA ===================== -->
+    <section class="seccion seccion--alterna" id="experiencia">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <p class="etiqueta reveal">04 — Trayectoria</p>
+          <h2 class="seccion__titulo reveal">Experiencia.</h2>
+        </div>
+        <div class="linea-tiempo" id="experiencia-lista"></div>
+      </div>
+    </section>
+
+    <!-- ===================== HABILIDADES ===================== -->
+    <section class="seccion" id="habilidades">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <p class="etiqueta reveal">05 — Habilidades</p>
+          <h2 class="seccion__titulo reveal">Herramientas que uso.</h2>
+        </div>
+        <div class="habilidades" id="habilidades-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== FORMACIÓN ===================== -->
+    <section class="seccion seccion--alterna" id="formacion">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <p class="etiqueta reveal">06 — Formación</p>
+          <h2 class="seccion__titulo reveal">Estudios y certificaciones.</h2>
+        </div>
+
+        <div class="formacion__grid">
+          <div>
+            <h3 class="subtitulo reveal">
+              <svg class="ico" aria-hidden="true"><use href="#i-graduacion"></use></svg>
+              Educación
+            </h3>
+            <div class="educacion" id="educacion-lista"></div>
+          </div>
+          <div>
+            <h3 class="subtitulo reveal">
+              <svg class="ico" aria-hidden="true"><use href="#i-medalla"></use></svg>
+              Certificaciones
+            </h3>
+            <div class="certificaciones" id="certificaciones-lista"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIOS ===================== -->
+    <section class="seccion" id="testimonios" hidden>
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <p class="etiqueta reveal">07 — Testimonios</p>
+          <h2 class="seccion__titulo reveal">Lo que dicen de mi trabajo.</h2>
+        </div>
+        <div class="testimonios" id="testimonios-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section class="seccion" id="contacto">
+      <div class="contenedor">
+        <div class="contacto reveal">
+          <div class="contacto__texto">
+            <p class="etiqueta">08 — Contacto</p>
+            <h2 class="contacto__titulo" id="contacto-titulo">¿Construimos algo juntos?</h2>
+            <p class="contacto__intro" id="contacto-texto"></p>
+
+            <div class="contacto__correo">
+              <a class="contacto__email" id="contacto-email" href="#">
+                <svg class="ico" aria-hidden="true"><use href="#i-correo"></use></svg>
+                <span></span>
+              </a>
+              <button class="icono-boton contacto__copiar" id="boton-copiar" type="button" aria-label="Copiar correo" title="Copiar correo">
+                <svg class="ico" aria-hidden="true"><use href="#i-copiar"></use></svg>
+              </button>
+            </div>
+
+            <div class="contacto__redes" id="contacto-redes"></div>
+          </div>
+
+          <form class="formulario" id="contacto-form" novalidate>
+            <div class="campo">
+              <label for="campo-nombre">Tu nombre</label>
+              <input id="campo-nombre" name="nombre" type="text" placeholder="¿Cómo te llamas?" required autocomplete="name">
+            </div>
+            <div class="campo">
+              <label for="campo-email">Tu correo</label>
+              <input id="campo-email" name="email" type="email" placeholder="tu@correo.com" required autocomplete="email">
+            </div>
+            <div class="campo">
+              <label for="campo-mensaje">Mensaje</label>
+              <textarea id="campo-mensaje" name="mensaje" rows="5" placeholder="Cuéntame qué tienes en mente…" required></textarea>
+            </div>
+            <button class="boton boton--primario formulario__enviar" type="submit">
+              Enviar mensaje
+              <svg class="ico" aria-hidden="true"><use href="#i-enviar"></use></svg>
+            </button>
+            <p class="formulario__nota" id="formulario-nota"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="contenedor footer__interior">
+      <p>© <span id="anio">2026</span> <span id="footer-nombre">Esteban</span>. Todos los derechos reservados.</p>
+      <p class="footer__nota">Diseñado y construido con HTML, CSS y JavaScript.</p>
+      <a class="footer__arriba" href="#inicio" aria-label="Volver arriba">
+        <svg class="ico" aria-hidden="true"><use href="#i-flecha-arriba"></use></svg>
+      </a>
+    </div>
+  </footer>
+
+  <button class="volver-arriba" id="volver-arriba" type="button" aria-label="Volver arriba">
+    <svg class="ico" aria-hidden="true"><use href="#i-flecha-arriba"></use></svg>
+  </button>
+
+  <!-- ===================== ICONOS ===================== -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-flecha-arriba-derecha" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-flecha-abajo" viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7"/></symbol>
+    <symbol id="i-flecha-arriba" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 19V5"/></symbol>
+    <symbol id="i-descargar" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-correo" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-telefono" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-ubicacion" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></symbol>
+    <symbol id="i-globo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-luna" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-enviar" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-externo" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-maletin" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-graduacion" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-medalla" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></symbol>
+    <symbol id="i-codigo" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+    <symbol id="i-capas" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+    <symbol id="i-brillos" viewBox="0 0 24 24"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4M19 17v4M3 5h4M17 19h4"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8"/></symbol>
+    <symbol id="i-comilla" viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-usuario" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-carpeta" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
+    <symbol id="i-copiar" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  </svg>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="contenido.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
